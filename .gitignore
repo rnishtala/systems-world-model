@@ -1,0 +1,19 @@
+# Generated artifacts stay outside source control.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.DS_Store
+upstream/
+runs/
+data/
+artifacts/
+checkpoints/
+*.npz
+*.npy
+*.ckpt
+*.pt
+*.pkl
+*.pdf

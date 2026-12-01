@@ -1,0 +1,11 @@
+{
+  "re1-ob": "rcaeval-re1-ob",
+  "re1-ss": "rcaeval-re1-ss",
+  "re1-tt": "rcaeval-re1-tt",
+  "re2-ob": "rcaeval-confirm-v1",
+  "re2-ss": "rcaeval-re2-ss",
+  "re2-tt": "rcaeval-train-ticket",
+  "re3-ob": "rcaeval-re3-independent",
+  "re3-ss": "rcaeval-re3-ss",
+  "re3-tt": "rcaeval-re3-train-ticket"
+}
